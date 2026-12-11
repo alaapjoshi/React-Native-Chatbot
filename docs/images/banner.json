@@ -1,0 +1,23 @@
+{
+ "title": "React Native Chatbot",
+ "eyebrow": "Expo app demo",
+ "tagline": "A simple chat app for developers learning to call the OpenAI API from React Native.",
+ "chips": [
+  "React Native",
+  "Expo",
+  "Axios",
+  "OpenAI API"
+ ],
+ "accent": "#007BFF",
+ "stats": [
+  [
+   "3",
+   "launch targets"
+  ],
+  [
+   "121",
+   "lines in App.js"
+  ]
+ ],
+ "shot": "/Users/alaapjoshi/Developer/readme-redo/React-Native-Chatbot/assets/example_screen.png"
+}
